@@ -14,3 +14,6 @@ This is the most important window in the program, as it allows you to actually s
 
 * Hire HR Break/HR/LR: These buttons function like the Hire Next button, but instead of the generally next available viewer, it selects the next viewer that falls underneath these categories. Perfect if you're trying to run a help stream and are looking for the next LR/HR viewer to play, or need a viewer finished with their HR Break for that ~~dank grillmaster~~ Alatreon.
 
+* Toggle Skip/Bailed: These buttons allow you to manually mark someone as skipped or bailed. Ideal if you know your friend went to the bathroom or something like that.
+
+* Clean List: This removes all of the viewers from the list that are marked as having already played. Mostly for keeping the list clean.
