@@ -12,4 +12,4 @@ Well, it's a bot, so through chat commands, obviously!
 
 * !upnext: This shows the next three viewers that the Hire Next button will pull out. **This is a temporary command, until a !list command can be implemented in full again!**
 
-* !list: _While not currently implemented yet, this command is intended to allow viewers to see the full list on an external source somewhere, probably Google Sheets._
+* !list: _While not currently implemented yet, this command is intended to allow viewers to see the full list on an external source somewhere, probably Google Sheets. This is a planned feature._
