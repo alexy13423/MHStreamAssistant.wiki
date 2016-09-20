@@ -12,7 +12,7 @@ This is the most important window in the program, as it allows you to actually s
 
 * Add New Hunter: This allows you to manually add a new viewer to the list. **NOTE: While the hunter name and rank need not necessarily be accurate, it is important that you type in the viewer name correctly, as typing in a different name will prevent the bot from allowing that viewer to skip/unskip their turn on their own!** 
 
-![View of the Add New Hunter dialog.](https://gyazo.com/f810b6196c879cca101d90ce0c6a5e6d)
+![View of the Add New Hunter dialog.](https://i.gyazo.com/f810b6196c879cca101d90ce0c6a5e6d.png)
 
 * Hire HR Break/HR/LR: These buttons function like the Hire Next button, but instead of the generally next available viewer, it selects the next viewer that falls underneath these categories. Perfect if you're trying to run a help stream and are looking for the next LR/HR viewer to play, or need a viewer finished with their HR Break for that ~~dank grillmaster~~ Alatreon.
 
