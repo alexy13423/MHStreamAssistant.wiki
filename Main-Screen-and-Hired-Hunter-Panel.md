@@ -8,7 +8,7 @@ At the top, there are various buttons that open up the other windows for MHStrea
 
 * 
 
-* Priority List: This opens the 
+* Priority List: This opens the [https://github.com/alexy13423/MHStreamAssistant/wiki/Priority-List-Panel](Priority List panel).
 
 * Options: This opens up the Options panel. **Make sure to click this when starting the bot for stream, because you have to activate signups through this panel (Turn Bot On)!**
 
