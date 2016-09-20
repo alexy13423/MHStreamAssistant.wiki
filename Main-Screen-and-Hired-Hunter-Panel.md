@@ -6,9 +6,9 @@
 
 At the top, there are various buttons that open up the other windows for MHStreamHelper.
 
-* 
+* Hunter Table: This opens the [Hunter List](https://github.com/alexy13423/MHStreamAssistant/wiki/Hunter-List-Panel) panel.
 
-* Priority List: This opens the [https://github.com/alexy13423/MHStreamAssistant/wiki/Priority-List-Panel](Priority List panel).
+* Priority List: This opens the [Priority List](https://github.com/alexy13423/MHStreamAssistant/wiki/Priority-List-Panel) panel.
 
 * Options: This opens up the Options panel. **Make sure to click this when starting the bot for stream, because you have to activate signups through this panel (Turn Bot On)!**
 
