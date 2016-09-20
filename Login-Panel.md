@@ -1,1 +1,1 @@
-f
+![Login Panel view.](https://i.gyazo.com/7e25052c95b597069989286a2b949305.png)
