@@ -28,8 +28,6 @@ For each of the (up to three) hunters selected, the buttons underneath each hunt
 
 * Undo Hire: This moves the hunter out of the Hired Hunter panel, and returns their state to either waiting, or a waiting-with-priority state (if they had priority when they joined the queue). For if you mistakenly hire someone and need to get someone else in, mostly.
 
-* Hunter Bailed!: This moves the hunter out of the Hired Hunter panel, and marks them as "bailed" in the Hunter Table. This means that, if you save the priority list later, the hunter won't be marked as having priority, so use this only for people that get up to their turn, but then fail to show up for it.
-
-They've got plenty of opportunities to pass on their turn temporarily, after all, so yeah.
+* Hunter Bailed!: This moves the hunter out of the Hired Hunter panel, and marks them as "bailed" in the Hunter Table. This means that, if you save the priority list later, the hunter won't be marked as having priority, so use this only for people that get up to their turn, but then fail to show up for it. They've got plenty of opportunities to pass on their turn temporarily, after all, so yeah.
 
 [Back to Main Page](https://github.com/alexy13423/MHStreamAssistant/wiki)
