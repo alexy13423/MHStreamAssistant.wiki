@@ -18,4 +18,6 @@ Create a folder anywhere that a program can edit files normally (so someplace li
 
 [Priority List Panel](https://github.com/alexy13423/MHStreamAssistant/wiki/Priority-List-Panel)
 
+[Google Sheet Link Panel](https://github.com/alexy13423/MHStreamAssistant/wiki/Google-Sheet-Link-Panel)
+
 [Chat Commands](https://github.com/alexy13423/MHStreamAssistant/wiki/Bot-Chat-Commands)
